@@ -1,0 +1,44 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #ddd;
+  padding: 25px;
+  position: fixed;
+}
+
+.logo {
+  font-size: 22px;
+  margin-bottom: 25px;
+  text-align: left;
+  font-weight: bold;
+}
+
+nav a {
+  display: block;
+  font-size: 18px;
+  text-decoration: none;
+  margin-bottom: 18px;
+  padding: 10px;
+  border-radius: 8px;
+  color: #333;
+}
+
+nav a:hover {
+  background: #f1f1f1;
+}
+
+.logout-btn {
+  margin-top: 40px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: #ff4444;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #e63333;
+}
